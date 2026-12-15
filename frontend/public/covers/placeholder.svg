@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="400" viewBox="0 0 300 400" role="img" aria-label="默认封面">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#242433"/><stop offset="1" stop-color="#3a2430"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="400" fill="url(#bg)"/>
+  <circle cx="240" cy="80" r="90" fill="#ff2c55" opacity="0.18"/>
+  <text x="24" y="200" font-size="34" font-weight="700" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif">漫剧星球</text>
+  <text x="24" y="236" font-size="14" fill="#ffffff" opacity="0.7" font-family="PingFang SC, Microsoft YaHei, sans-serif">AI DRAMA STUDIO</text>
+  <path d="M24 300 l0 46 l36 -23 z" fill="#ffffff" opacity="0.3"/>
+</svg>
