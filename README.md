@@ -234,9 +234,12 @@ feat(drama): 漫剧/剧集 CRUD、审核状态流转与统计接口
 feat(frontend): Vue 3 前端骨架、登录注册与漫剧浏览
 feat(frontend): 投稿管理、剧集管理、审核台与 ECharts 看板
 test/docs: 接口自动化测试、容器化配置与工程文档
+docs: 补充远程仓库地址与推送说明
 ```
 
-远程仓库已配置为 `origin = https://github.com/keqing97/keqing97.git`，推送到 main：
+远程仓库已配置为 `origin = https://github.com/keqing97/keqing97.git`，并已推送到 main 分支：
+<https://github.com/keqing97/keqing97>（提交记录截图见 `docs/screenshots/11-github-commits.png`）。
+后续更新继续推送：
 
 ```bash
 cd D:\deepseek\work\aidrama
@@ -277,6 +280,7 @@ git push -u origin main
 | 投稿表单（封面上传） | ![投稿](docs/screenshots/07-drama-form.png) |
 | 剧集管理 | ![剧集](docs/screenshots/08-episodes.png) |
 | 审核台（管理员） | ![审核台](docs/screenshots/09-admin-audit.png) |
+| GitHub 远程仓库（提交日志） | ![提交日志](docs/screenshots/11-github-commits.png) |
 
 ## 十二、已知限制与后续优化
 
