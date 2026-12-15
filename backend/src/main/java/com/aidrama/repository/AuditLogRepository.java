@@ -1,0 +1,15 @@
+package com.aidrama.repository;
+
+import com.aidrama.entity.AuditLog;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.List;
+
+public interface AuditLogRepository extends JpaRepository<AuditLog, Long> {
+
+    List<AuditLog> findByDramaIdOrderByCreatedAtDesc(Long dramaId);
+
+    List<AuditLog> findTop50ByOrderByCreatedAtDesc();
+
+    void deleteByDramaId(Long dramaId);
+}
