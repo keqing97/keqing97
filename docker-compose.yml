@@ -1,0 +1,50 @@
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: aidrama-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: root123456
+      MYSQL_DATABASE: aidrama
+      MYSQL_USER: aidrama
+      MYSQL_PASSWORD: aidrama123
+      TZ: Asia/Shanghai
+    command: --character-set-server=utf8mb4 --collation-server=utf8mb4_general_ci
+    volumes:
+      - aidrama-mysql-data:/var/lib/mysql
+      - ./sql:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-proot123456"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    ports:
+      - "3306:3306"
+
+  backend:
+    build: ./backend
+    container_name: aidrama-backend
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:mysql://mysql:3306/aidrama?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true
+      SPRING_DATASOURCE_USERNAME: aidrama
+      SPRING_DATASOURCE_PASSWORD: aidrama123
+      APP_UPLOAD_DIR: /app/uploads
+      APP_JWT_SECRET: aidrama-docker-secret-key-please-change-0123456789
+    volumes:
+      - aidrama-uploads:/app/uploads
+    depends_on:
+      mysql:
+        condition: service_healthy
+    ports:
+      - "8080:8080"
+
+  frontend:
+    build: ./frontend
+    container_name: aidrama-frontend
+    depends_on:
+      - backend
+    ports:
+      - "8088:80"
+
+volumes:
+  aidrama-mysql-data:
+  aidrama-uploads:
