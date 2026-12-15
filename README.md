@@ -2,6 +2,8 @@
 
 > JavaEE 企业级开发课程期末项目 —— Spring Boot 4 + Java 21 + MySQL 8 + Vue 3 前后端分离架构
 
+**远程仓库**：<https://github.com/keqing97/keqing97>
+
 一个围绕「AI 漫剧」题材的在线平台（类红果短剧）：作者投稿自己的漫剧作品，平台管理员审核通过后上架；
 读者按分类与热度浏览、播放、收藏。项目覆盖用户注册登录、漫剧/剧集管理、审核状态流转、播放计数、
 收藏、条件检索与分页、图片上传、ECharts 数据看板等完整业务闭环。
@@ -234,15 +236,15 @@ feat(frontend): 投稿管理、剧集管理、审核台与 ECharts 看板
 test/docs: 接口自动化测试、容器化配置与工程文档
 ```
 
-推送到 GitHub / Gitee（把地址换成你的仓库）：
+远程仓库已配置为 `origin = https://github.com/keqing97/keqing97.git`，推送到 main：
 
 ```bash
-git remote add origin https://github.com/<你的用户名>/aidrama-platform.git
-git branch -M main
+cd D:\deepseek\work\aidrama
+git remote -v
 git push -u origin main
 ```
 
-> 请把仓库地址替换到本 README 顶部，并在答辩前确认远程仓库可见（私有仓库请给任课教师开放只读权限）。
+> 答辩前请确认远程仓库可见（私有仓库请给任课教师开放只读权限），并在报告中写明仓库地址。
 
 ## 十、AI 工具使用说明
 
