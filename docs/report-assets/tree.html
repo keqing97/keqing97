@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #ffffff; font-family: "Microsoft YaHei", "PingFang SC", sans-serif; color: #1f2937; }
+  .wrap { width: 1600px; padding: 20px 26px; }
+  .title { font-size: 26px; font-weight: 700; text-align: center; color: #123a6b; margin-bottom: 14px; }
+  .cols { display: flex; gap: 18px; }
+  .panel { border: 1.5px solid #c7d5e8; border-radius: 10px; overflow: hidden; }
+  .panel h3 { margin: 0; background: #2563a8; color: #fff; font-size: 19px; padding: 9px 14px; }
+  .tree { width: 700px; padding: 12px 16px; font-family: Consolas, "Microsoft YaHei", monospace; font-size: 16px; line-height: 1.62; background: #f7fafd; }
+  .tree .c { color: #6b7f99; }
+  .readme { flex: 1; padding: 14px 20px; font-size: 16px; line-height: 1.65; background: #fbfcfe; }
+  .readme h4 { margin: 0 0 4px; font-size: 24px; color: #123a6b; }
+  .readme .sub { color: #4b5f78; margin-bottom: 10px; }
+  .readme .tag { display: inline-block; background: #eef4fb; border: 1px solid #c7d5e8; border-radius: 5px; padding: 1px 8px; font-size: 13px; color: #123a6b; margin: 0 4px 4px 0; }
+  .readme h5 { margin: 10px 0 3px; font-size: 17px; color: #123a6b; }
+  .readme code { background: #eef4fb; padding: 1px 5px; border-radius: 4px; font-family: Consolas, monospace; font-size: 14px; }
+  .readme ul { margin: 3px 0; padding-left: 20px; }
+  .readme li { margin: 1px 0; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; margin-top: 6px; }
+  th, td { border: 1px solid #c7d5e8; padding: 4px 8px; text-align: left; }
+  th { background: #eef4fb; color: #123a6b; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="title">漫剧星球 · 前后端分离工程目录结构与 README.md 说明</div>
+  <div class="cols">
+    <div class="panel">
+      <h3>工程目录（GitHub：keqing97/keqing97）</h3>
+      <div class="tree">
+aidrama/<br>
+├── backend/ <span class="c"># Spring Boot 4.1.3 + Java 21 + Maven</span><br>
+│   ├── pom.xml<br>
+│   └── src/main/java/com/aidrama<br>
+│       ├── controller/ <span class="c"># REST 接口</span><br>
+│       ├── service/ <span class="c"># 业务规则 / 事务 / 状态机</span><br>
+│       ├── repository/ <span class="c"># Spring Data JPA</span><br>
+│       ├── entity/ <span class="c"># User / Drama / Episode / AuditLog / Favorite</span><br>
+│       ├── dto/ <span class="c"># 请求 / 响应 + 参数校验</span><br>
+│       ├── security/ <span class="c"># JWT、RBAC、当前用户</span><br>
+│       ├── config/ exception/ common/<br>
+│       └── AidramaApplication.java<br>
+├── frontend/ <span class="c"># Vue 3 + Vite + Element Plus + ECharts</span><br>
+│   ├── src/api components router stores views<br>
+│   └── public/covers/ <span class="c"># 12 张内置封面</span><br>
+├── sql/ <span class="c"># schema.sql / data.sql</span><br>
+├── docs/ <span class="c"># 架构、API、RULES、prompt-log、截图</span><br>
+├── docker-compose.yml<br>
+├── README.md<br>
+└── .gitignore
+      </div>
+    </div>
+    <div class="panel">
+      <h3>README.md 预览（仓库根目录）</h3>
+      <div class="readme">
+        <h4>漫剧星球 · AI 漫剧在线平台</h4>
+        <div class="sub">JavaEE 企业级开发课程期末项目 —— Spring Boot 4 + Java 21 + MySQL 8 + Vue 3 前后端分离架构</div>
+        <div>
+          <span class="tag">Spring Boot 4.1.3</span>
+          <span class="tag">Java 21</span>
+          <span class="tag">MySQL 8.0</span>
+          <span class="tag">Vue 3</span>
+          <span class="tag">Element Plus</span>
+          <span class="tag">ECharts</span>
+        </div>
+        <h5>远程仓库</h5>
+        <div><code>https://github.com/keqing97/keqing97</code></div>
+        <h5>前后端启动方式</h5>
+        <ul>
+          <li>sql：<code>mysql -u root -p &lt; sql/schema.sql</code>、<code>data.sql</code></li>
+          <li>后端：<code>cd backend &amp;&amp; mvn spring-boot:run</code>（:8080）</li>
+          <li>前端：<code>cd frontend &amp;&amp; pnpm install &amp;&amp; pnpm dev</code>（:5173）</li>
+        </ul>
+        <h5>默认测试账号</h5>
+        <table>
+          <tr><th>角色</th><th>用户名</th><th>密码</th></tr>
+          <tr><td>管理员</td><td>admin</td><td>Admin@123</td></tr>
+          <tr><td>普通用户</td><td>2024001</td><td>Test@1234</td></tr>
+        </table>
+        <h5>功能概览</h5>
+        <div>注册登录 · 投稿审核状态机 · 漫剧/剧集 CRUD · 条件检索分页 · 封面图片上传 · 收藏与播放计数 · ECharts 数据看板</div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

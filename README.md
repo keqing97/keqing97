@@ -247,6 +247,10 @@ git remote -v
 git push -u origin main
 ```
 
+期末纸质实验报告（封面 + 正文 5 页，含架构图、数据表概览、页面截图与提交日志截图）：
+[期末实验报告-漫剧星球-孔璟琦-20242122292.docx](docs/期末实验报告-漫剧星球-孔璟琦-20242122292.docx)
+（同名 PDF：[PDF 版](docs/期末实验报告-漫剧星球-孔璟琦-20242122292.pdf)）。
+
 > 答辩前请确认远程仓库可见（私有仓库请给任课教师开放只读权限），并在报告中写明仓库地址。
 
 ## 十、AI 工具使用说明
@@ -276,6 +280,7 @@ git push -u origin main
 | 漫剧详情（剧集/播放/收藏） | ![详情](docs/screenshots/03-drama-detail.png) |
 | 数据看板（ECharts） | ![看板](docs/screenshots/04-dashboard.png) |
 | 登录页 | ![登录](docs/screenshots/05-login.png) |
+| 注册页 | ![注册](docs/screenshots/12-register.png) |
 | 我的作品 | ![我的作品](docs/screenshots/06-my-dramas.png) |
 | 投稿表单（封面上传） | ![投稿](docs/screenshots/07-drama-form.png) |
 | 剧集管理 | ![剧集](docs/screenshots/08-episodes.png) |
