@@ -4,7 +4,7 @@
       <img :src="coverOf(drama.coverUrl)" :alt="drama.title" loading="lazy" />
       <span class="card-tag">{{ drama.category }}</span>
       <span v-if="showStatus" class="card-status">
-        <el-tag :type="statusType(drama.status)" size="small" effect="dark">{{ statusLabel(drama.status) }}</el-tag>
+        <el-tag :type="statusType(drama.status)" size="small" effect="light">{{ statusLabel(drama.status) }}</el-tag>
       </span>
       <span class="card-play">▶ {{ formatCount(drama.playCount) }}</span>
     </router-link>

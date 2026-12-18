@@ -73,7 +73,7 @@
       <el-timeline-item v-for="log in logs" :key="log.id" :timestamp="formatDateTime(log.createdAt)" placement="top">
         <b>{{ actionText[log.action] || log.action }}</b>
         <span style="color: var(--muted); margin-left: 8px">{{ log.operatorName }}</span>
-        <div v-if="log.remark" style="color: #c3c7d1; margin-top: 4px">{{ log.remark }}</div>
+    <div v-if="log.remark" style="color: var(--muted); margin-top: 4px">{{ log.remark }}</div>
       </el-timeline-item>
     </el-timeline>
     <div v-else class="empty">暂无审核记录</div>

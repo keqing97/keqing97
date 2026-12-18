@@ -31,18 +31,24 @@ const pieRef = ref()
 const barRef = ref()
 const lineRef = ref()
 const charts = []
-const textColor = '#cfd3dc'
-const gridLine = 'rgba(255,255,255,0.08)'
+const textColor = '#475569'
+const gridLine = '#e2e8f0'
+const tooltip = {
+  backgroundColor: '#ffffff',
+  borderColor: '#e2e8f0',
+  textStyle: { color: '#0f172a' }
+}
 
 function pieOption(stats) {
   return {
-    tooltip: { trigger: 'item', formatter: '{b}: {c} 部 ({d}%)' },
+    color: ['#2563eb', '#3b82f6', '#60a5fa', '#93c5fd', '#1d4ed8', '#38bdf8', '#818cf8'],
+    tooltip: { ...tooltip, trigger: 'item', formatter: '{b}: {c} 部 ({d}%)' },
     legend: { textStyle: { color: textColor }, bottom: 0 },
     series: [{
       type: 'pie',
       radius: ['38%', '68%'],
       center: ['50%', '46%'],
-      itemStyle: { borderRadius: 6, borderColor: '#14141d', borderWidth: 2 },
+      itemStyle: { borderRadius: 6, borderColor: '#ffffff', borderWidth: 2 },
       label: { color: textColor, formatter: '{b} {c} 部' },
       data: stats.map((s) => ({ name: s.category, value: s.total }))
     }]
@@ -51,7 +57,7 @@ function pieOption(stats) {
 
 function barOption(top) {
   return {
-    tooltip: { trigger: 'axis' },
+    tooltip: { ...tooltip, trigger: 'axis' },
     grid: { left: 78, right: 20, top: 30, bottom: 70 },
     xAxis: {
       type: 'category',
@@ -74,8 +80,8 @@ function barOption(top) {
       itemStyle: {
         borderRadius: [6, 6, 0, 0],
         color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [
-          { offset: 0, color: '#ff7a3d' },
-          { offset: 1, color: '#ff2c55' }
+          { offset: 0, color: '#60a5fa' },
+          { offset: 1, color: '#2563eb' }
         ])
       }
     }]
@@ -84,7 +90,7 @@ function barOption(top) {
 
 function lineOption(trend) {
   return {
-    tooltip: { trigger: 'axis' },
+    tooltip: { ...tooltip, trigger: 'axis' },
     grid: { left: 40, right: 24, top: 30, bottom: 40 },
     xAxis: {
       type: 'category',
@@ -98,12 +104,12 @@ function lineOption(trend) {
       smooth: true,
       symbolSize: 8,
       data: trend.map((t) => t.count),
-      lineStyle: { color: '#ff2c55', width: 3 },
-      itemStyle: { color: '#ff7a3d' },
+      lineStyle: { color: '#2563eb', width: 3 },
+      itemStyle: { color: '#3b82f6' },
       areaStyle: {
         color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [
-          { offset: 0, color: 'rgba(255,44,85,0.35)' },
-          { offset: 1, color: 'rgba(255,44,85,0.02)' }
+          { offset: 0, color: 'rgba(37, 99, 235, 0.28)' },
+          { offset: 1, color: 'rgba(37, 99, 235, 0.02)' }
         ])
       }
     }]

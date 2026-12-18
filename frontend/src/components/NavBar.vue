@@ -23,7 +23,7 @@
             <span class="user-chip">
               <el-avatar :size="28">{{ (auth.user?.nickname || auth.user?.username || 'U').slice(0, 1) }}</el-avatar>
               <span>{{ auth.user?.nickname || auth.user?.username }}</span>
-              <el-tag v-if="auth.isAdmin" size="small" type="danger" effect="dark">管理员</el-tag>
+              <el-tag v-if="auth.isAdmin" size="small" type="primary" effect="light">管理员</el-tag>
             </span>
             <template #dropdown>
               <el-dropdown-menu>

@@ -1,23 +1,36 @@
 :root {
-  --brand: #ff2c55;
-  --brand-2: #ff7a3d;
-  --bg: #08080c;
-  --panel: #14141d;
-  --panel-2: #1b1b26;
-  --line: rgba(255, 255, 255, 0.08);
-  --muted: #9aa1ad;
-}
+  color-scheme: light;
+  --brand: #2563eb;
+  --brand-2: #60a5fa;
+  --brand-strong: #1d4ed8;
+  --brand-soft: #eff6ff;
+  --bg: #f5f8ff;
+  --panel: #ffffff;
+  --panel-2: #f3f7ff;
+  --line: #e2e8f0;
+  --line-strong: #d7e3f4;
+  --text: #0f172a;
+  --text-2: #334155;
+  --muted: #64748b;
+  --shadow-sm: 0 6px 20px rgba(37, 99, 235, 0.06);
+  --shadow-md: 0 18px 42px rgba(37, 99, 235, 0.10);
 
-html.dark {
-  --el-color-primary: #ff2c55;
-  --el-color-primary-light-3: #ff5c7c;
-  --el-color-primary-light-5: #ff8ca3;
-  --el-color-primary-dark-2: #d91f43;
-  --el-bg-color: #14141d;
-  --el-bg-color-page: #08080c;
-  --el-bg-color-overlay: #1b1b26;
-  --el-border-color: rgba(255, 255, 255, 0.12);
-  --el-fill-color-blank: #14141d;
+  --el-color-primary: #2563eb;
+  --el-color-primary-light-3: #5b8ef4;
+  --el-color-primary-light-5: #92b3f7;
+  --el-color-primary-light-7: #c8dbfb;
+  --el-color-primary-light-8: #dbe7fd;
+  --el-color-primary-light-9: #edf3fe;
+  --el-color-primary-dark-2: #1d4ed8;
+  --el-bg-color: #ffffff;
+  --el-bg-color-page: #f5f8ff;
+  --el-bg-color-overlay: #ffffff;
+  --el-border-color: #dbe4f0;
+  --el-border-color-light: #e5ebf4;
+  --el-fill-color-blank: #ffffff;
+  --el-text-color-primary: #0f172a;
+  --el-text-color-regular: #334155;
+  --el-text-color-secondary: #64748b;
 }
 
 * {
@@ -27,11 +40,11 @@ html.dark {
 body {
   margin: 0;
   min-height: 100vh;
-  color: #f2f3f7;
+  color: var(--text);
   font-family: 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', system-ui, sans-serif;
   background:
-    radial-gradient(900px 500px at 10% -10%, rgba(255, 44, 85, 0.16), transparent 60%),
-    radial-gradient(760px 460px at 95% 0%, rgba(255, 122, 61, 0.1), transparent 60%),
+    radial-gradient(900px 500px at 8% -8%, rgba(37, 99, 235, 0.09), transparent 60%),
+    radial-gradient(760px 460px at 96% 0%, rgba(96, 165, 250, 0.12), transparent 58%),
     var(--bg);
   -webkit-font-smoothing: antialiased;
 }
@@ -59,9 +72,10 @@ a {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(8, 8, 12, 0.82);
+  background: rgba(255, 255, 255, 0.86);
   backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--line);
+  box-shadow: 0 6px 24px rgba(37, 99, 235, 0.04);
 }
 
 .nav-inner {
@@ -79,6 +93,7 @@ a {
   gap: 10px;
   font-weight: 700;
   font-size: 18px;
+  color: var(--text);
 }
 
 .brand-mark {
@@ -88,8 +103,9 @@ a {
   display: grid;
   place-items: center;
   background: linear-gradient(135deg, var(--brand), var(--brand-2));
-  box-shadow: 0 8px 20px rgba(255, 44, 85, 0.35);
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.28);
   font-size: 14px;
+  color: #fff;
 }
 
 .brand-text small {
@@ -114,14 +130,14 @@ a {
 }
 
 .nav-links a:hover {
-  color: #fff;
-  background: rgba(255, 255, 255, 0.06);
+  color: var(--brand);
+  background: var(--brand-soft);
 }
 
 .nav-links a.active {
   color: #fff;
-  background: linear-gradient(135deg, rgba(255, 44, 85, 0.9), rgba(255, 122, 61, 0.85));
-  box-shadow: 0 8px 20px rgba(255, 44, 85, 0.25);
+  background: linear-gradient(135deg, var(--brand), #3b82f6);
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.22);
 }
 
 .nav-right {
@@ -136,7 +152,7 @@ a {
   align-items: center;
   gap: 8px;
   cursor: pointer;
-  color: #e7e9ee;
+  color: var(--text);
   font-size: 13px;
   outline: none;
 }
@@ -176,22 +192,24 @@ a {
 }
 
 .section-head .more:hover {
-  color: #fff;
+  color: var(--brand);
 }
 
 .panel {
   border: 1px solid var(--line);
   border-radius: 16px;
-  background: rgba(20, 20, 29, 0.75);
+  background: var(--panel);
   padding: 20px;
+  box-shadow: var(--shadow-sm);
 }
 
 .empty {
   padding: 56px 20px;
   text-align: center;
   color: var(--muted);
-  border: 1px dashed rgba(255, 255, 255, 0.16);
+  border: 1px dashed var(--line-strong);
   border-radius: 16px;
+  background: rgba(255, 255, 255, 0.55);
 }
 
 /* ---------- 首页 Hero ---------- */
@@ -202,10 +220,11 @@ a {
   align-items: center;
   padding: 40px;
   border-radius: 26px;
-  border: 1px solid var(--line);
+  border: 1px solid #dbe7fb;
   background:
-    linear-gradient(120deg, rgba(255, 44, 85, 0.22), rgba(255, 122, 61, 0.08) 45%, rgba(20, 20, 29, 0.2)),
-    var(--panel);
+    radial-gradient(520px 260px at 92% -10%, rgba(96, 165, 250, 0.28), transparent 65%),
+    linear-gradient(120deg, #eef5ff, #ffffff 56%, #f6faff);
+  box-shadow: var(--shadow-md);
   overflow: hidden;
   position: relative;
 }
@@ -216,27 +235,28 @@ a {
   border-radius: 999px;
   font-size: 12px;
   letter-spacing: 1px;
-  color: #ffd4dc;
-  background: rgba(255, 255, 255, 0.07);
-  border: 1px solid var(--line);
+  color: var(--brand);
+  background: var(--brand-soft);
+  border: 1px solid #cfe0fb;
 }
 
 .hero h1 {
   margin: 18px 0 14px;
   font-size: clamp(28px, 3.4vw, 44px);
   line-height: 1.18;
+  color: var(--text);
 }
 
 .hero h1 em {
   font-style: normal;
-  background: linear-gradient(120deg, #ff5470, #ff9a5c);
+  background: linear-gradient(120deg, #2563eb, #60a5fa);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
 
 .hero p {
-  color: #c3c7d1;
+  color: #475569;
   line-height: 1.9;
   max-width: 480px;
 }
@@ -257,6 +277,7 @@ a {
 .hero-stats strong {
   display: block;
   font-size: 24px;
+  color: var(--brand-strong);
 }
 
 .hero-stats span {
@@ -275,8 +296,8 @@ a {
   aspect-ratio: 3 / 4;
   object-fit: cover;
   border-radius: 14px;
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+  border: 3px solid #ffffff;
+  box-shadow: 0 18px 40px rgba(37, 99, 235, 0.18);
 }
 
 .hero-posters img:nth-child(1) { left: 2%; top: 40px; transform: rotate(-6deg); }
@@ -295,13 +316,14 @@ a {
   overflow: hidden;
   background: var(--panel);
   border: 1px solid var(--line);
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.04);
   transition: transform 0.22s, border-color 0.22s, box-shadow 0.22s;
 }
 
 .drama-card:hover {
   transform: translateY(-6px);
-  border-color: rgba(255, 44, 85, 0.45);
-  box-shadow: 0 22px 40px rgba(0, 0, 0, 0.5);
+  border-color: rgba(37, 99, 235, 0.35);
+  box-shadow: 0 22px 40px rgba(37, 99, 235, 0.12);
 }
 
 .drama-card .cover {
@@ -329,7 +351,7 @@ a {
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, transparent 45%, rgba(8, 8, 12, 0.9));
+  background: linear-gradient(180deg, transparent 48%, rgba(15, 23, 42, 0.6));
 }
 
 .card-tag {
@@ -341,7 +363,7 @@ a {
   padding: 4px 9px;
   border-radius: 6px;
   color: #fff;
-  background: linear-gradient(135deg, rgba(255, 44, 85, 0.92), rgba(255, 122, 61, 0.9));
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.96), rgba(96, 165, 250, 0.92));
 }
 
 .card-status {
@@ -359,9 +381,9 @@ a {
   font-size: 11px;
   padding: 4px 9px;
   border-radius: 999px;
-  color: #e7e9ee;
-  background: rgba(8, 8, 12, 0.62);
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #fff;
+  background: rgba(15, 23, 42, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.35);
 }
 
 .card-body {
@@ -375,6 +397,7 @@ a {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+  color: var(--text);
 }
 
 .card-meta {
@@ -387,7 +410,7 @@ a {
 }
 
 .card-meta .score {
-  color: #ffb457;
+  color: #f59e0b;
 }
 
 /* ---------- 详情 ---------- */
@@ -404,7 +427,7 @@ a {
   object-fit: cover;
   border-radius: 18px;
   border: 1px solid var(--line);
-  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+  box-shadow: 0 18px 40px rgba(37, 99, 235, 0.12);
   background: var(--panel-2);
 }
 
@@ -431,7 +454,7 @@ a {
 }
 
 .detail-desc {
-  color: #c3c7d1;
+  color: #475569;
   line-height: 1.9;
   margin: 16px 0 20px;
   white-space: pre-line;
@@ -447,7 +470,7 @@ a {
 .fact {
   padding: 12px 14px;
   border-radius: 12px;
-  background: rgba(255, 255, 255, 0.035);
+  background: #f8fbff;
   border: 1px solid var(--line);
 }
 
@@ -460,6 +483,7 @@ a {
 
 .fact strong {
   font-size: 18px;
+  color: var(--text);
 }
 
 /* ---------- 表单 ---------- */
@@ -468,7 +492,8 @@ a {
   margin: 0 auto;
   border-radius: 20px;
   border: 1px solid var(--line);
-  background: rgba(20, 20, 29, 0.8);
+  background: var(--panel);
+  box-shadow: var(--shadow-sm);
   padding: 30px 32px 26px;
 }
 
@@ -509,7 +534,8 @@ a {
   padding: 20px;
   border-radius: 16px;
   border: 1px solid var(--line);
-  background: linear-gradient(160deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.015));
+  background: linear-gradient(160deg, #ffffff, #f3f8ff);
+  box-shadow: var(--shadow-sm);
 }
 
 .stat-card span {
@@ -521,6 +547,7 @@ a {
   display: block;
   margin-top: 8px;
   font-size: 28px;
+  color: var(--brand-strong);
 }
 
 .chart-grid {
@@ -533,7 +560,8 @@ a {
   height: 320px;
   border: 1px solid var(--line);
   border-radius: 16px;
-  background: rgba(20, 20, 29, 0.7);
+  background: var(--panel);
+  box-shadow: var(--shadow-sm);
   padding: 8px;
 }
 
@@ -564,7 +592,8 @@ a {
   margin: 40px auto;
   border: 1px solid var(--line);
   border-radius: 20px;
-  background: rgba(20, 20, 29, 0.85);
+  background: var(--panel);
+  box-shadow: var(--shadow-md);
   padding: 30px;
 }
 
@@ -589,7 +618,8 @@ a {
   padding: 14px 16px;
   border: 1px solid var(--line);
   border-radius: 14px;
-  background: rgba(20, 20, 29, 0.7);
+  background: var(--panel);
+  box-shadow: var(--shadow-sm);
 }
 
 .pagination-wrap {
@@ -601,6 +631,7 @@ a {
 .page-title {
   margin: 6px 0 4px;
   font-size: 26px;
+  color: var(--text);
 }
 
 .page-sub {
