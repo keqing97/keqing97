@@ -36,7 +36,7 @@
 | 认证鉴权 | Spring Security + JWT（HS256，轻量实现） | 7.1 |
 | 前端框架 | Vue 3 + Vue Router + Pinia + Axios | 3.5 / 4.6 / 2.3 / 1.22 |
 | 前端构建 | Vite | 6.4 |
-| UI 组件库 | Element Plus（暗色主题） | 2.14 |
+| UI 组件库 | Element Plus（白色 + 蓝色主题） | 2.14 |
 | 数据可视化 | ECharts | 5.6 |
 | 自动化测试 | JUnit 5 + AssertJ + H2（MySQL 模式）+ JDK HttpClient | — |
 
@@ -48,7 +48,7 @@
 
 - **工程规范**：根目录 `backend/`、`frontend/`、`sql/` 清晰分离；后端按 `controller / service / repository / entity / dto / config / security / exception` 分层；`pom.xml` 与 Maven 构建规范；根目录维护 `README.md` 与 `.gitignore`；本地 Git 按功能分阶段提交。
 - **核心业务闭环**：注册/登录 → 投稿（待审核）→ 管理员审核（通过 / 驳回）→ 上架展示、播放、收藏 → 下架 → 重新提交，状态流转全程记录到 `audit_log`，并联动 `users`、`drama`、`episode`、`audit_log`、`favorite` 五张表。
-- **页面交互**：Vue 3 + Element Plus 暗色界面，包含表单校验、错误提示、二次确认、空状态、分页器、路由守卫与登录态持久化。
+- **页面交互**：Vue 3 + Element Plus 白色与蓝色为主的清爽界面，包含表单校验、错误提示、二次确认、空状态、分页器、路由守卫与登录态持久化。
 - **接口设计**：RESTful JSON 接口，统一响应结构 `{code, message, data}`，配套全局异常处理与参数校验。
 
 ### 进阶特性
@@ -94,7 +94,7 @@ aidrama/
 │       ├── components/ NavBar、DramaCard
 │       ├── router/     路由与登录 / 管理员守卫
 │       ├── stores/     Pinia 登录态
-│       ├── styles/     全局暗色样式
+│       ├── styles/     全局白蓝主题样式
 │       ├── utils/      状态、日期、播放量格式化
 │       └── views/      首页、漫剧库、详情、登录注册、我的作品、收藏、
 │                       投稿/编辑、剧集管理、审核台、用户管理、数据看板、404
