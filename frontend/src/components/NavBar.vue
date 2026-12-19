@@ -2,7 +2,7 @@
   <header class="site-header">
     <div class="nav-inner">
       <router-link to="/" class="brand">
-        <span class="brand-mark">▶</span>
+        <span class="brand-mark"><img src="/logo.svg" alt="漫剧星球二次元女孩图标" /></span>
         <span class="brand-text">漫剧星球<small>AI DRAMA STUDIO</small></span>
       </router-link>
 
