@@ -75,7 +75,7 @@ POST /api/auth/register
 
 ```json
 {
-  "id": 1, "title": "星海拾荒者", "coverUrl": "/covers/p01.svg", "category": "科幻末世",
+  "id": 1, "title": "星海拾荒者", "coverUrl": "/covers/p01.jpg", "category": "科幻末世",
   "totalEpisodes": 8, "status": "APPROVED", "playCount": 1286500, "rating": 9.2,
   "releaseDate": "2026-03-12", "rejectReason": null, "authorId": 2, "authorName": "漫剧作者小孔",
   "favorited": false, "createdAt": "2026-12-08T10:00:00", "updatedAt": "2026-12-08T10:00:00"

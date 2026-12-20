@@ -88,7 +88,7 @@ aidrama/
 │   └── src/test/java/com/aidrama/AidramaApiTest.java   # 8 个端到端接口测试
 ├── frontend/                         # Vue 3 + Vite 前端
 │   ├── package.json、vite.config.js、index.html、Dockerfile、nginx.conf
-│   ├── public/covers/                # 12 张内置 SVG 封面
+│   ├── public/covers/                # 16 张按剧名生成的短剧封面（JPG）
 │   └── src
 │       ├── api/        Axios 实例（JWT 注入、统一响应处理）+ 接口封装
 │       ├── components/ NavBar、DramaCard
@@ -275,6 +275,8 @@ git push -u origin main
 - [docs/prompt-log.md](docs/prompt-log.md)：关键提示词与 AI 产出验收记录；
 - [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)：架构与请求链路；
 - [docs/API.md](docs/API.md)：接口文档。
+
+此外，16 张短剧封面底图由 Pollinations AI 图像生成服务按剧名批量生成，再通过 HTML/CSS 叠加剧名、分类、作者与宣传语，版式参考番茄小说等网文平台的大标题人物封面风格；封面底图保留生成服务标识。
 
 开发中遇到并解决的典型问题：
 
