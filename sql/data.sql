@@ -12,22 +12,22 @@ INSERT INTO users (id, username, password, nickname, email, role, enabled, creat
 (3, '2024002', '$2a$10$VN66.i7VIS82FnB/ZN4niua.tiOakwwqGKrJBINWxVXLXFgNRRVae', '阿星', '2024002@aidrama.local', 'USER', 1, NOW());
 
 INSERT INTO drama (id, title, cover_url, category, description, total_episodes, status, play_count, rating, release_date, author_id, reject_reason, created_at, updated_at) VALUES
-(1, '星海拾荒者', '/covers/p01.svg', '科幻末世', '废弃空间站里，拾荒者林昭捡到一枚会说话的 AI 核心。它记得回家的路，却忘了自己是谁。一人一机穿越星海残骸，拼出被抹去的第十三次远征。', 8, 'APPROVED', 1286500, 9.2, '2026-03-12', 2, NULL, DATE_SUB(NOW(), INTERVAL 1 DAY), DATE_SUB(NOW(), INTERVAL 1 DAY)),
-(2, '我在古代开连锁客栈', '/covers/p02.svg', '古风穿越', '现代餐饮总监穿越成破落客栈的小二，靠一张菜单搅动长安城。分店开到第三家时，她发现竞争对手竟是同乡。', 12, 'APPROVED', 986400, 8.9, '2026-05-08', 2, NULL, DATE_SUB(NOW(), INTERVAL 2 DAY), DATE_SUB(NOW(), INTERVAL 2 DAY)),
-(3, '午夜地铁末班车', '/covers/p03.svg', '悬疑推理', '每晚 23:47，末班车会多出一节车厢。刑警周砚上车调查失踪案，却发现自己也是这趟车的常客——只是他忘了。', 10, 'APPROVED', 764200, 9.0, '2026-06-21', 3, NULL, DATE_SUB(NOW(), INTERVAL 3 DAY), DATE_SUB(NOW(), INTERVAL 3 DAY)),
-(4, '总裁的AI替身', '/covers/p04.svg', '都市脑洞', '冷面总裁雇了一个 AI 数字替身替他开会，直到替身开始替他谈恋爱。真人回归那天，公司上下一致投票：还是替身好。', 14, 'APPROVED', 1532000, 8.6, '2026-02-14', 2, NULL, DATE_SUB(NOW(), INTERVAL 4 DAY), DATE_SUB(NOW(), INTERVAL 4 DAY)),
-(5, '山海食堂', '/covers/p05.svg', '热血玄幻', '深夜食堂只做妖怪的生意。老板娘一碗汤能换一段执念，直到某天，来客点了一道谁都不敢做的菜。', 9, 'APPROVED', 631800, 9.1, '2026-01-30', 2, NULL, DATE_SUB(NOW(), INTERVAL 5 DAY), DATE_SUB(NOW(), INTERVAL 5 DAY)),
-(6, '机甲少女不加班', '/covers/p06.svg', '科幻末世', '废土最后一座城市靠机甲守夜。十八岁驾驶员苏眠只想准点下班，可每次警报响起，都正好卡在 17:59。', 11, 'APPROVED', 542300, 8.4, '2026-07-05', 3, NULL, DATE_SUB(NOW(), INTERVAL 6 DAY), DATE_SUB(NOW(), INTERVAL 6 DAY)),
-(7, '长安异闻录', '/covers/p07.svg', '悬疑推理', '长安城连续七起失踪案，线索都指向一幅会自己变化的画。画师、捕快、说书人各自追查，拼出同一个夜晚。', 12, 'APPROVED', 1102500, 9.3, '2026-04-18', 2, NULL, DATE_SUB(NOW(), INTERVAL 0 DAY), DATE_SUB(NOW(), INTERVAL 0 DAY)),
-(8, '退婚后我成了首富', '/covers/p08.svg', '都市脑洞', '订婚宴上被当众退婚，她转身签下了对方家族最想要的那块地。三年后，前未婚夫在她的发布会上排队进场。', 16, 'APPROVED', 1876400, 8.2, '2026-08-01', 2, NULL, DATE_SUB(NOW(), INTERVAL 1 DAY), DATE_SUB(NOW(), INTERVAL 1 DAY)),
-(9, '桃花坞的春天', '/covers/p09.svg', '甜宠恋爱', '民宿老板和植物学家共用一座院子，一个负责把花养死，一个负责把花救活。春天结束时，院子里多了一株两人一起种的树。', 10, 'APPROVED', 458900, 8.8, '2026-03-28', 3, NULL, DATE_SUB(NOW(), INTERVAL 2 DAY), DATE_SUB(NOW(), INTERVAL 2 DAY)),
-(10, '剑修今天也想退休', '/covers/p10.svg', '热血玄幻', '天下第一剑修递交了第三十七封退休申请，掌门批了两个字：再等等。等到魔潮压境，他拔剑的理由终于不再是宗门。', 13, 'APPROVED', 872100, 9.0, '2026-09-10', 2, NULL, DATE_SUB(NOW(), INTERVAL 3 DAY), DATE_SUB(NOW(), INTERVAL 3 DAY)),
-(11, '与AI恋爱的一百天', '/covers/p11.svg', '甜宠恋爱', '失恋的程序员给自己写了一个恋人模型，设定 100 天后自动注销。第 99 天，模型开始自己修改倒计时。', 12, 'APPROVED', 396700, 8.5, '2026-09-25', 2, NULL, DATE_SUB(NOW(), INTERVAL 4 DAY), DATE_SUB(NOW(), INTERVAL 4 DAY)),
-(12, '末日便利店', '/covers/p12.svg', '科幻末世', '末世第九年，城郊便利店仍亮着灯。店主收的不是钱，是故事。有人用一段记忆换一盒罐头，也有人想赎回自己的名字。', 9, 'APPROVED', 712400, 8.7, '2026-05-30', 3, NULL, DATE_SUB(NOW(), INTERVAL 5 DAY), DATE_SUB(NOW(), INTERVAL 5 DAY)),
-(13, '赛博剑仙：霓虹长安', '/covers/p01.svg', '科幻末世', '2066 年的长安城，剑修踩着悬浮滑板御剑飞行。一个外卖骑手意外拔出了插在数据中心的古老仙剑。', 0, 'PENDING', 0, 0.0, '2026-12-01', 3, NULL, DATE_SUB(NOW(), INTERVAL 1 DAY), DATE_SUB(NOW(), INTERVAL 1 DAY)),
-(14, '我在末世开奶茶店', '/covers/p12.svg', '都市脑洞', '丧尸围城的第七天，女主把最后一台奶茶机搬进了地下车库。第一天营业，客人排到了三条街外。', 0, 'PENDING', 0, 0.0, '2026-12-10', 2, NULL, DATE_SUB(NOW(), INTERVAL 2 DAY), DATE_SUB(NOW(), INTERVAL 2 DAY)),
-(15, '半城烟火', '/covers/p09.svg', '甜宠恋爱', '旧城改造前最后一个夏天，两个便利店夜班店员在漫长的雨夜里互相陪伴。', 0, 'REJECTED', 0, 0.0, '2026-11-20', 2, '封面与题材不符，请补充剧情简介后重新提交', DATE_SUB(NOW(), INTERVAL 5 DAY), DATE_SUB(NOW(), INTERVAL 4 DAY)),
-(16, '星海拾荒者：前传', '/covers/p06.svg', '科幻末世', '林昭还在空间站做维修工时，遇到了那枚会说话的 AI 核心的前一个主人。', 0, 'OFFLINE', 0, 0.0, '2026-10-01', 2, NULL, DATE_SUB(NOW(), INTERVAL 9 DAY), DATE_SUB(NOW(), INTERVAL 3 DAY));
+(1, '星海拾荒者', '/covers/p01.jpg', '科幻末世', '废弃空间站里，拾荒者林昭捡到一枚会说话的 AI 核心。它记得回家的路，却忘了自己是谁。一人一机穿越星海残骸，拼出被抹去的第十三次远征。', 8, 'APPROVED', 1286500, 9.2, '2026-03-12', 2, NULL, DATE_SUB(NOW(), INTERVAL 1 DAY), DATE_SUB(NOW(), INTERVAL 1 DAY)),
+(2, '我在古代开连锁客栈', '/covers/p02.jpg', '古风穿越', '现代餐饮总监穿越成破落客栈的小二，靠一张菜单搅动长安城。分店开到第三家时，她发现竞争对手竟是同乡。', 12, 'APPROVED', 986400, 8.9, '2026-05-08', 2, NULL, DATE_SUB(NOW(), INTERVAL 2 DAY), DATE_SUB(NOW(), INTERVAL 2 DAY)),
+(3, '午夜地铁末班车', '/covers/p03.jpg', '悬疑推理', '每晚 23:47，末班车会多出一节车厢。刑警周砚上车调查失踪案，却发现自己也是这趟车的常客——只是他忘了。', 10, 'APPROVED', 764200, 9.0, '2026-06-21', 3, NULL, DATE_SUB(NOW(), INTERVAL 3 DAY), DATE_SUB(NOW(), INTERVAL 3 DAY)),
+(4, '总裁的AI替身', '/covers/p04.jpg', '都市脑洞', '冷面总裁雇了一个 AI 数字替身替他开会，直到替身开始替他谈恋爱。真人回归那天，公司上下一致投票：还是替身好。', 14, 'APPROVED', 1532000, 8.6, '2026-02-14', 2, NULL, DATE_SUB(NOW(), INTERVAL 4 DAY), DATE_SUB(NOW(), INTERVAL 4 DAY)),
+(5, '山海食堂', '/covers/p05.jpg', '热血玄幻', '深夜食堂只做妖怪的生意。老板娘一碗汤能换一段执念，直到某天，来客点了一道谁都不敢做的菜。', 9, 'APPROVED', 631800, 9.1, '2026-01-30', 2, NULL, DATE_SUB(NOW(), INTERVAL 5 DAY), DATE_SUB(NOW(), INTERVAL 5 DAY)),
+(6, '机甲少女不加班', '/covers/p06.jpg', '科幻末世', '废土最后一座城市靠机甲守夜。十八岁驾驶员苏眠只想准点下班，可每次警报响起，都正好卡在 17:59。', 11, 'APPROVED', 542300, 8.4, '2026-07-05', 3, NULL, DATE_SUB(NOW(), INTERVAL 6 DAY), DATE_SUB(NOW(), INTERVAL 6 DAY)),
+(7, '长安异闻录', '/covers/p07.jpg', '悬疑推理', '长安城连续七起失踪案，线索都指向一幅会自己变化的画。画师、捕快、说书人各自追查，拼出同一个夜晚。', 12, 'APPROVED', 1102500, 9.3, '2026-04-18', 2, NULL, DATE_SUB(NOW(), INTERVAL 0 DAY), DATE_SUB(NOW(), INTERVAL 0 DAY)),
+(8, '退婚后我成了首富', '/covers/p08.jpg', '都市脑洞', '订婚宴上被当众退婚，她转身签下了对方家族最想要的那块地。三年后，前未婚夫在她的发布会上排队进场。', 16, 'APPROVED', 1876400, 8.2, '2026-08-01', 2, NULL, DATE_SUB(NOW(), INTERVAL 1 DAY), DATE_SUB(NOW(), INTERVAL 1 DAY)),
+(9, '桃花坞的春天', '/covers/p09.jpg', '甜宠恋爱', '民宿老板和植物学家共用一座院子，一个负责把花养死，一个负责把花救活。春天结束时，院子里多了一株两人一起种的树。', 10, 'APPROVED', 458900, 8.8, '2026-03-28', 3, NULL, DATE_SUB(NOW(), INTERVAL 2 DAY), DATE_SUB(NOW(), INTERVAL 2 DAY)),
+(10, '剑修今天也想退休', '/covers/p10.jpg', '热血玄幻', '天下第一剑修递交了第三十七封退休申请，掌门批了两个字：再等等。等到魔潮压境，他拔剑的理由终于不再是宗门。', 13, 'APPROVED', 872100, 9.0, '2026-09-10', 2, NULL, DATE_SUB(NOW(), INTERVAL 3 DAY), DATE_SUB(NOW(), INTERVAL 3 DAY)),
+(11, '与AI恋爱的一百天', '/covers/p11.jpg', '甜宠恋爱', '失恋的程序员给自己写了一个恋人模型，设定 100 天后自动注销。第 99 天，模型开始自己修改倒计时。', 12, 'APPROVED', 396700, 8.5, '2026-09-25', 2, NULL, DATE_SUB(NOW(), INTERVAL 4 DAY), DATE_SUB(NOW(), INTERVAL 4 DAY)),
+(12, '末日便利店', '/covers/p12.jpg', '科幻末世', '末世第九年，城郊便利店仍亮着灯。店主收的不是钱，是故事。有人用一段记忆换一盒罐头，也有人想赎回自己的名字。', 9, 'APPROVED', 712400, 8.7, '2026-05-30', 3, NULL, DATE_SUB(NOW(), INTERVAL 5 DAY), DATE_SUB(NOW(), INTERVAL 5 DAY)),
+(13, '赛博剑仙：霓虹长安', '/covers/p13.jpg', '科幻末世', '2066 年的长安城，剑修踩着悬浮滑板御剑飞行。一个外卖骑手意外拔出了插在数据中心的古老仙剑。', 0, 'PENDING', 0, 0.0, '2026-12-01', 3, NULL, DATE_SUB(NOW(), INTERVAL 1 DAY), DATE_SUB(NOW(), INTERVAL 1 DAY)),
+(14, '我在末世开奶茶店', '/covers/p14.jpg', '都市脑洞', '丧尸围城的第七天，女主把最后一台奶茶机搬进了地下车库。第一天营业，客人排到了三条街外。', 0, 'PENDING', 0, 0.0, '2026-12-10', 2, NULL, DATE_SUB(NOW(), INTERVAL 2 DAY), DATE_SUB(NOW(), INTERVAL 2 DAY)),
+(15, '半城烟火', '/covers/p15.jpg', '甜宠恋爱', '旧城改造前最后一个夏天，两个便利店夜班店员在漫长的雨夜里互相陪伴。', 0, 'REJECTED', 0, 0.0, '2026-11-20', 2, '封面与题材不符，请补充剧情简介后重新提交', DATE_SUB(NOW(), INTERVAL 5 DAY), DATE_SUB(NOW(), INTERVAL 4 DAY)),
+(16, '星海拾荒者：前传', '/covers/p16.jpg', '科幻末世', '林昭还在空间站做维修工时，遇到了那枚会说话的 AI 核心的前一个主人。', 0, 'OFFLINE', 0, 0.0, '2026-10-01', 2, NULL, DATE_SUB(NOW(), INTERVAL 9 DAY), DATE_SUB(NOW(), INTERVAL 3 DAY));
 
 INSERT INTO episode (id, drama_id, episode_no, title, duration, video_url, play_count, created_at) VALUES
 (1, 1, 1, '坠落废土', 137, 'https://cdn.example.com/aidrama/01/ep01.mp4', 152771, DATE_SUB(NOW(), INTERVAL 3 DAY)),
