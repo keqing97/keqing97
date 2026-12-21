@@ -49,6 +49,7 @@
 - **工程规范**：根目录 `backend/`、`frontend/`、`sql/` 清晰分离；后端按 `controller / service / repository / entity / dto / config / security / exception` 分层；`pom.xml` 与 Maven 构建规范；根目录维护 `README.md` 与 `.gitignore`；本地 Git 按功能分阶段提交。
 - **核心业务闭环**：注册/登录 → 投稿（待审核）→ 管理员审核（通过 / 驳回）→ 上架展示、播放、收藏 → 下架 → 重新提交，状态流转全程记录到 `audit_log`，并联动 `users`、`drama`、`episode`、`audit_log`、`favorite` 五张表。
 - **页面交互**：Vue 3 + Element Plus 白色与蓝色为主的清爽界面，包含表单校验、错误提示、二次确认、空状态、分页器、路由守卫与登录态持久化。
+- **广告招商**：首页「广告招商」按钮可打开商务合作弹窗，展示虚拟商务邮箱与招商电话，支持 mailto / tel 协议。
 - **接口设计**：RESTful JSON 接口，统一响应结构 `{code, message, data}`，配套全局异常处理与参数校验。
 
 ### 进阶特性
